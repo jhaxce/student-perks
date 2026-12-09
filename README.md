@@ -292,7 +292,7 @@ A definitive collection of premium software, cloud infrastructure, and professio
 | **Zoom** | Video Conferencing | Free + School Plans | **Free** | Open to All | [Link](https://zoom.us/) |
 | **Grammarly** | Writing Assistant | Premium Discount | **Discount** | Student | [Link](https://www.grammarly.com/edu) |
 | **Evernote** | Note Taking | 50% Off Personal | **Discount** | Student | [Link](https://evernote.com/students) |
-| **Taskade** | Taskade Genesis apps & workspace | 30% off first invoice on a yearly plan (code **CYBER**; new subscribers; ends Dec 31, 2026 PT) | **Discount** | New subscribers | [Link](https://www.taskade.com/pricing) |
+| **Taskade** | Taskade Genesis apps & workspace | 30% off the first year of a yearly plan (code **CYBER**; new subscribers; ends Dec 31, 2026 PT) | **Discount** | New subscribers | [Link](https://www.taskade.com/pricing) |
 | **Typeform** | Forms & Surveys | Student Discount | **Discount** | Student | [Link](https://help.typeform.com/hc/en-us/articles/360039728951-Non-profit-NGO-and-student-discounts-at-Typeform) |
 | **Prezi** | Presentations | Edu Account | **Free** | Student (Email) | [Link](https://prezi.com/education/) |
 | **Miro** | Whiteboarding | Education Plan | **Free** | Student (Email) | [Link](https://miro.com/education-whiteboard/) |
