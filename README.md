@@ -281,6 +281,7 @@ A definitive collection of premium software, cloud infrastructure, and professio
 
 | Name | Description | Benefits | Type | Role/Req | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **500Toolbox** | Free online tools library | 500+ free tools, no signup for most | **Free** | Open to All | [Link](https://www.500toolbox.com/) |
 | **Notion** | Workspace/Wiki | Plus Plan Free | **Free** | Student (Email) | [Link](https://www.notion.com/product/notion-for-education) |
 | **Microsoft 365** | Office Suite | Full Office Apps | **Free** | Student (School Must Join) | [Link](https://www.microsoft.com/en-us/education/products/office) |
 | **Google Workspace** | Productivity Suite | Full Access via School | **Free** | Student (School Must Join) | [Link](https://edu.google.com/) |
