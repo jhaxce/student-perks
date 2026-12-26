@@ -8,6 +8,12 @@
   <meta name="description"
     content="{{ page.description | default: site.description | default: 'Curated student discounts and resources for students.' }}">
 
+  <!-- jhaxce.com holds the maintained guides; this page mirrors them.
+       Home page only, so the 404 page never points at the guides. -->
+  {% if page.url == '/' %}
+  <link rel="canonical" href="https://jhaxce.com/blog/student-perks/">
+  {% endif %}
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
