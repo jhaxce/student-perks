@@ -144,8 +144,8 @@ A definitive collection of premium software, cloud infrastructure, and professio
 | **1Password** | Password Manager | 1 Year Free | **Free** | Student (GitHub Pack) | [Link](https://1password.com/developers/students) |
 | **Bitwarden** | Password Manager | Free Plan | **Free** | Open to All | [Link](https://bitwarden.com/) |
 | **Dashlane** | Password Manager | 6 Months Premium | **Free** | Student | [Link](https://www.dashlane.com/students) |
-| **HackTheBox** | Pentesting Labs | Student Rate Subscription | **Discount** | Student (.edu Email) | [Link](https://help.hackthebox.com/en/articles/7973133-getting-the-student-subscription) |
-| **TryHackMe** | Cyber Training | 20% Off Premium | **Discount** | Student (Email) | [Link](https://help.tryhackme.com/en/articles/6494960-student-discount) |
+| **HackTheBox** | Pentesting Labs | HTB Academy Student Plan, $10/month | **Discount** | Student (School Email or Proof of Enrollment) | [Link](https://help.hackthebox.com/en/articles/13465244-getting-the-student-subscription) |
+| **TryHackMe** | Cyber Training | 20% Off Annual Premium | **Discount** | Student (Email) | [Link](https://help.tryhackme.com/en/articles/6494960-student-discount) |
 | **PentesterLab** | Web Security Labs | Student Discount | **Discount** | Student | [Link](https://pentesterlab.com/) |
 | **Shodan** | IoT Search Engine | Membership Upgrade | **Free** | Student (.edu Email) | [Link](https://help.shodan.io/the-basics/academic-upgrade) |
 | **Maltego** | OSINT Graphing | Basic Plan | **Free** | Open to All | [Link](https://www.maltego.com/maltego-community/) |
