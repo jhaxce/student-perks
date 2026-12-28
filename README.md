@@ -430,6 +430,8 @@ This project was inspired by and includes resources from:
 | [awesome-student-resources](https://github.com/Shashwat-19/awesome-student-resources/) | Template inspiration | MIT |
 | [GitHub Education Pack](https://education.github.com/pack) | Official GitHub student offers | — |
 
+- [dpeakm Student Guides](https://dpeakm.com/freebies/) - Step-by-step Chinese guides to student perks (GitHub Pack, Azure, JetBrains, Figma) with eligibility checks.
+
 Special thanks to the open-source community for maintaining these resources!
 
 </details>
