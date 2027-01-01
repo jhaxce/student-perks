@@ -225,6 +225,7 @@ A definitive collection of premium software, cloud infrastructure, and professio
 | **ChatGPT Plus** | AI Assistant | 50% Off ($10/mo) | **Discount** | Student (SheerID, US/CA) | [Link](https://help.openai.com/en/articles/10968654-student-discounts-for-chatgpt-plus-uscanada) |
 | **HyperWrite** | AI Writing Assistant | 50% Off Premium | **Discount** | Student (.edu Email) | [Link](https://www.hyperwriteai.com/faq/does-hyperwrite-offer-a-student-discount) |
 | **Julius AI** | Data Analysis AI | Education Discount | **Discount** | Student | [Link](https://julius.ai/docs/account/discounts) |
+| **Omi Plus** | Four AI Products (CLI, Work, Done, TeamUp) | 6 Months Free, No Card | **Free** | Student (Email) | [Link](https://builditomi.com/students) |
 
 </details>
 
