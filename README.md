@@ -188,6 +188,7 @@ A definitive collection of premium software, cloud infrastructure, and professio
 | **IconScout** | Icons & Lottie | 1 Year Pro Plan | **Free** | Student (GitHub Pack) | [Link](https://iconscout.com/github-students) |
 | **DaVinci Resolve** | Video Editor | Full Version | **Free** | Open to All | [Link](https://www.blackmagicdesign.com/products/davinciresolve) |
 | **Descript** | Audio/Video Editor | Education Discount | **Discount** | Student/Educator | [Link](https://help.descript.com/hc/en-us/articles/10255872422029-Non-Profit-and-Education-subscription) |
+| **Motionmart** | UI Kits with Code | 50% Off First Month (code STUDENT50, until 30 June 2027) | **Discount** | Student (Code, no ID check) | [Link](https://motionmart.store/pricing?promo=STUDENT50) |
 | **ThemeIsle** | WordPress Themes | 1 Year Neve Pro | **Free** | Student (GitHub Pack) | [Link](https://themeisle.com/github-students/) |
 
 </details>
